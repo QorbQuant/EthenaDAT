@@ -1777,18 +1777,18 @@
   },
   {
     "date":"2026-12-03",
-    "usde_close":4.275,
-    "ena_price":0.101493,
-    "usdew_close":0.891900003,
+    "usde_close":4.15,
+    "ena_price":0.100418,
+    "usdew_close":0.8199999928,
     "shares_outstanding":24139375.0,
     "ena_holdings":3029000000.0,
-    "market_cap":103195830.0,
-    "ena_nav":307421229.0,
-    "nav_per_share":12.7353,
-    "mnav":0.3357,
+    "market_cap":100178409.0,
+    "ena_nav":304164753.0,
+    "nav_per_share":12.6004,
+    "mnav":0.3294,
     "ena_unlocked":3029000000.0,
-    "nav_unlocked":307421229.0,
-    "nav_unlocked_per_share":12.7353,
-    "mnav_unlocked":0.3357
+    "nav_unlocked":304164753.0,
+    "nav_unlocked_per_share":12.6004,
+    "mnav_unlocked":0.3294
   }
 ]
