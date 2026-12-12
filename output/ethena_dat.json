@@ -1870,5 +1870,21 @@
     "nav_unlocked":304191109.0,
     "nav_unlocked_per_share":12.6014,
     "mnav_unlocked":0.3262
+  },
+  {
+    "date":"2026-12-11",
+    "usde_close":4.28,
+    "ena_price":0.093059,
+    "usdew_close":0.9499999881,
+    "shares_outstanding":24139375.0,
+    "ena_holdings":3029000000.0,
+    "market_cap":103316530.0,
+    "ena_nav":281875494.0,
+    "nav_per_share":11.677,
+    "mnav":0.3665,
+    "ena_unlocked":3029000000.0,
+    "nav_unlocked":281875494.0,
+    "nav_unlocked_per_share":11.677,
+    "mnav_unlocked":0.3665
   }
 ]
